@@ -1,0 +1,33 @@
+name: watchlist_film
+description: "Kitty Watchlist - Koleksi & Watchlist Film (Ujian CPMK 04 Pemrograman Mobile, Paket 2)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.8.0
+  get: ^4.7.2
+  flutter_dotenv: ^6.0.2
+  image_picker: ^1.2.4
+  google_fonts: ^9.0.0
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # File .env dibaca saat runtime oleh flutter_dotenv.
+  # File ini TIDAK ikut di-commit (lihat .gitignore), salin dari .env.example.
+  assets:
+    - .env
