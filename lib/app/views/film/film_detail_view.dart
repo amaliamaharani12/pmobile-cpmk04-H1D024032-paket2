@@ -145,10 +145,7 @@ class FilmDetailView extends GetView<FilmDetailController> {
                           ),
                           child: ClipRRect(
                             borderRadius: BorderRadius.circular(20),
-                            child: Hero(
-                              tag: 'poster-${film.id}',
-                              child: PosterImage(film: film, catSize: 84),
-                            ),
+                            child: PosterImage(film: film, catSize: 84),
                           ),
                         ),
                       ),

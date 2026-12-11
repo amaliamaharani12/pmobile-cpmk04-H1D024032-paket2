@@ -621,10 +621,7 @@ class _FilmCard extends StatelessWidget {
                     child: Stack(
                       fit: StackFit.expand,
                       children: [
-                        Hero(
-                          tag: 'poster-${film.id}',
-                          child: PosterImage(film: film, catSize: 54),
-                        ),
+                        PosterImage(film: film, catSize: 54),
                         Positioned(
                           top: 8,
                           right: 8,

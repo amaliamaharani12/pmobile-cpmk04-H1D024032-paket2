@@ -47,7 +47,8 @@ class AppPages {
       page: () => const FilmDetailView(),
       binding: FilmDetailBinding(),
       middlewares: [AuthMiddleware()],
-      transition: Transition.downToUp,
+      transition: Transition.cupertino,
+      transitionDuration: const Duration(milliseconds: 280),
     ),
     GetPage(
       name: Routes.filmForm,
