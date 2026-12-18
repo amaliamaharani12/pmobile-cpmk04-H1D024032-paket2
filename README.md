@@ -127,23 +127,26 @@ Jika pemanggilan tersebut tidak disertai indikator loading:
 
 ## Screenshot Aplikasi & Dashboard Supabase
 
-### 1. Register
+### 1. Login
+![Halaman Login](screenshots/01_login.jpeg)
+
+### 2. Register
 ![Halaman Register](screenshots/02_register.jpeg)
 
-### 2. Daftar Film - Tab Watchlist (Grid Poster)
+### 3. Daftar Film - Tab Watchlist (Grid Poster)
 ![Grid Poster Watchlist](screenshots/03_watchlist_grid.jpeg)
 
-### 3. Daftar Film - Tab Sudah Ditonton (Urut Judul & Rating)
+### 4. Daftar Film - Tab Sudah Ditonton (Urut Judul & Rating)
 ![Grid Poster Sudah Ditonton](screenshots/04_sudah_ditonton.jpeg)
 
-### 4. Form Tambah / Ubah Film
+### 5. Form Tambah / Ubah Film
 ![Form Tambah Ubah Film](screenshots/05_form_film.jpeg)
 
-### 5. Detail Film
+### 6. Detail Film
 ![Halaman Detail Film](screenshots/06_detail_film.jpeg)
 
-### 6. Supabase Table Editor (`public.film`)
+### 7. Supabase Table Editor (`public.film`)
 ![Table Editor Supabase](screenshots/07_supabase_table_editor.jpeg)
 
-### 7. Supabase Policies (Row Level Security)
+### 8. Supabase Policies (Row Level Security)
 ![Policies RLS Supabase](screenshots/08_supabase_policies.jpeg)
