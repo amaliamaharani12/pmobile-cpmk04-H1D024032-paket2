@@ -127,12 +127,23 @@ Jika pemanggilan tersebut tidak disertai indikator loading:
 
 ## Screenshot Aplikasi & Dashboard Supabase
 
-Simpan screenshot pada folder `screenshots/` setelah menjalankan aplikasi dan setup Supabase:
+### 1. Register
+![Halaman Register](screenshots/02_register.jpeg)
 
-1. `screenshots/01_login.png` - Halaman Login
-2. `screenshots/02_register.png` - Halaman Register
-3. `screenshots/03_watchlist_grid.png` - Grid Poster Tab Watchlist & Pencarian
-4. `screenshots/04_sudah_ditonton_sort.png` - Tab Sudah Ditonton & Bottom Sheet Urutkan
-5. `screenshots/05_form_film.png` - Form Tambah/Ubah Film & Pilihan Poster/Rating
-6. `screenshots/06_detail_film.png` - Halaman Detail Film & Dialog Konfirmasi Hapus
-7. `screenshots/07_supabase_table_policies.png` - Halaman Table Editor & Policies di Dashboard Supabase
+### 2. Daftar Film - Tab Watchlist (Grid Poster)
+![Grid Poster Watchlist](screenshots/03_watchlist_grid.jpeg)
+
+### 3. Daftar Film - Tab Sudah Ditonton (Urut Judul & Rating)
+![Grid Poster Sudah Ditonton](screenshots/04_sudah_ditonton.jpeg)
+
+### 4. Form Tambah / Ubah Film
+![Form Tambah Ubah Film](screenshots/05_form_film.jpeg)
+
+### 5. Detail Film
+![Halaman Detail Film](screenshots/06_detail_film.jpeg)
+
+### 6. Supabase Table Editor (`public.film`)
+![Table Editor Supabase](screenshots/07_supabase_table_editor.jpeg)
+
+### 7. Supabase Policies (Row Level Security)
+![Policies RLS Supabase](screenshots/08_supabase_policies.jpeg)
